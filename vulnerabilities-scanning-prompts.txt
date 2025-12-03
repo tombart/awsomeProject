@@ -1,0 +1,7 @@
+# copilot
+
+@workspace run static security code analysis according to the copilot-instructions.md and save it as CSV file named with app name
+
+# gemini
+
+help me write a sheet with critical vulnerabilities only per app
